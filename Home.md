@@ -11,5 +11,24 @@
    `asadmin create-domain --adminport 6000 --profile developer --user admin --instanceport 10080 domain2 `
   * After successful domain creation, start the domain
     `asadmin start-domain domain2` 
-*   
+* Install Node.js
+  https://nodejs.org/en/download/
+* Download Maven
+  https://maven.apache.org/download.cgi 
+  
+
+## Starting the Microservices
+* Flask Microservice
+  Go to Assignment 1\flask folder and execute the following command
+  `flaskservice.py flask run`
+  It should start running on http://localhost:5000
+* Java Microservice
+  * Go to Assignment 1\JavaMicroservice
+  * Run the following command to build `mvn clean install`
+  * Once the build is successful, goto http://localhost:6000 (glassfish admin console)
+  * Click on "Deploy an Application"
+ 
+
+    
+
   
