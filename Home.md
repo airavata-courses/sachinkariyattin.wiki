@@ -26,7 +26,9 @@
   * Go to Assignment 1\JavaMicroservice
   * Run the following command to build `mvn clean install`
   * Once the build is successful, goto http://localhost:6000 (glassfish admin console)
-  * Click on "Deploy an Application"
+  * Click on "Deploy an Application" --> Choose the .war (JavaMicroservice\target\JavaMicroservice.war) and select type 
+    "Web Application" --> Set "Context Root" to "JavaMicroservice" and click on OK.
+  * 
  
 
     
