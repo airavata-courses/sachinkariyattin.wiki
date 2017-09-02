@@ -18,6 +18,7 @@
 * Install MySQL
   * https://dev.mysql.com/downloads/file/?id=471661
   * Once installed, create database with name "registry" (username: root, password: 1234567)
+  * If you want to give different credentials, go to *Assignment 1\JavaMicroservice\src\main\java\com\sachin\services\RegistryService.java* and edit the username and password.
   * Connect to "registry" database and create table "logservice" with column name "messages varchar(50)"
 
 ## Starting the Microservices
