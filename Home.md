@@ -15,20 +15,32 @@
   https://nodejs.org/en/download/
 * Download Maven
   https://maven.apache.org/download.cgi 
-  
+* Install MySQL
+  * https://dev.mysql.com/downloads/file/?id=471661
+  * Once installed, create database with name "registry" (username: root, password: 1234567)
+  * Connect to "registry" database and create table "logservice" with column name "messages varchar(50)"
 
 ## Starting the Microservices
 * Flask Microservice
-  Go to Assignment 1\flask folder and execute the following command
+  * Go to Assignment 1\flask folder and execute the following command
   `flaskservice.py flask run`
-  It should start running on http://localhost:5000
+  * It should start running on http://localhost:5000
 * Java Microservice
-  * Go to Assignment 1\JavaMicroservice
+  * Go to "Assignment 1\JavaMicroservice"
   * Run the following command to build `mvn clean install`
   * Once the build is successful, goto http://localhost:6000 (glassfish admin console)
   * Click on "Deploy an Application" --> Choose the .war (JavaMicroservice\target\JavaMicroservice.war) and select type 
     "Web Application" --> Set "Context Root" to "JavaMicroservice" and click on OK.
-  * 
+  * Once deployed, click on "launch"
+* Deploying the UI
+  * Go to UI folder and using command prompt execute `node server.js`
+* API Gateway
+  * Go to apigateway folder and using command prompt execute `npm start`
+  * This will start the API gateway
+
+Once the services are started, you should be able to access the UI with the following URL `http://localhost:8080/index.html`
+
+
  
 
     
