@@ -44,8 +44,8 @@ Enter a message and click on "Submit"
 Click on Display to see the entered message with appended string
 
 ## Example Input and output
- `Input - Hello
- Output - HelloFlasAppendedbyJavaMicroservice`
+ Input - `Hello`
+ Output - `HelloFlasAppendedbyJavaMicroservice`
 
 
 
