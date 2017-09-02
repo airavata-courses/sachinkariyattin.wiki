@@ -1,4 +1,4 @@
-[[sachinkariyattin/Assignment%201/images/design.PNG]]
+[[https://github.com/airavata-courses/sachinkariyattin/blob/master/Assignment%201/images/design.PNG]]
 
 ### Microservice 1 (Flask)
  This Microservice takes the input from the user and appends "Flas" string to it and sends it to Microservice 2. This is developed using Flask framework.
