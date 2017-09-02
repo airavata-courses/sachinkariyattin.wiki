@@ -1,4 +1,4 @@
-[[Assignment 1/images/design.png]]
+[[*/images/design.png]]
 
 ### Microservice 1 (Flask)
  This Microservice takes the input from the user and appends "Flas" string to it and sends it to Microservice 2. This is developed using Flask framework.
