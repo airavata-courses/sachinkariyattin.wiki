@@ -34,6 +34,7 @@
     "Web Application" --> Set "Context Root" to "JavaMicroservice" and click on OK.
   * Once deployed, click on "launch"
 * Deploying the UI
+  * Execute `npm install connect serve-static`
   * Go to UI folder and using command prompt execute `node server.js`
 * API Gateway
   * Install API Gateway with the following command `npm install -g express-gateway`
