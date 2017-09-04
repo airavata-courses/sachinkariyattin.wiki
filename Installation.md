@@ -13,6 +13,8 @@
     `./asadmin start-domain domain2` 
 * Install Node.js
   https://nodejs.org/en/download/
+* Install JDK
+  http://www.oracle.com/technetwork/java/javase/downloads/index.html
 * Download Maven
   https://maven.apache.org/download.cgi 
 * Install MySQL
