@@ -10,7 +10,7 @@
   * Go to bin/asadmin and execute the following command
    `./asadmin create-domain --adminport 6000 --user admin --instanceport 10080 domain2 `
   * After successful domain creation, start the domain
-    `asadmin start-domain domain2` 
+    `./asadmin start-domain domain2` 
 * Install Node.js
   https://nodejs.org/en/download/
 * Download Maven
