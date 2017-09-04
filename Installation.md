@@ -36,6 +36,7 @@
 * Deploying the UI
   * Go to UI folder and using command prompt execute `node server.js`
 * API Gateway
+  * Install API Gateway with the following command `npm install -g express-gateway`
   * Go to apigateway folder and using command prompt execute `npm start`
   * This will start the API gateway
 
