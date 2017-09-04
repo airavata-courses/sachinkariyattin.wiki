@@ -48,7 +48,7 @@
 Once the services are started, you should be able to access the UI with the following URL `http://localhost:8080/index.html`
 
 Enter a message and click on "Submit"  
-Click on Display to see the entered message with appended string
+Click on "Display" to see the entered message with appended string (try to reload the page if you don't see any output, due to some latency with MySQL)
 
 ## Example Input and output
  Input - `Hello`   
