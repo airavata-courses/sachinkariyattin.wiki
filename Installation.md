@@ -24,7 +24,7 @@
 ## Starting the Microservices
 * Flask Microservice
   * Go to Assignment 1\flask folder and execute the following command
-  `flaskservice.py flask run`
+  `python flaskservice.py`
   * It should start running on http://localhost:5000
 * Java Microservice
   * Go to "Assignment 1\JavaMicroservice"
