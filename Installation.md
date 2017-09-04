@@ -36,11 +36,13 @@
     "Web Application" --> Set "Context Root" to "JavaMicroservice" and click on OK.
   * Once deployed, click on "launch"
 * Deploying the UI
+  * Go to UI folder
   * Execute `npm install connect serve-static`
-  * Go to UI folder and using command prompt execute `node server.js`
+  * Execute `node server.js`
 * API Gateway
+  * Go to apigateway folder
   * Install API Gateway with the following command `npm install -g express-gateway`
-  * Go to apigateway folder and using command prompt execute `npm start`
+  * Execute `npm start`
   * This will start the API gateway
 
 Once the services are started, you should be able to access the UI with the following URL `http://localhost:8080/index.html`
