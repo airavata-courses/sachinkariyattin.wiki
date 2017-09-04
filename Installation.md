@@ -8,7 +8,7 @@
   http://download.oracle.com/glassfish/5.0/promoted/latest-glassfish.zip
   * unzip it to a folder after downloading
   * Go to bin/asadmin and execute the following command
-   `./asadmin create-domain --adminport 6000 --user admin --instanceport 10080 domain2 `
+   `./asadmin create-domain --user admin --instanceport 10080 domain2 `
   * After successful domain creation, start the domain
     `./asadmin start-domain domain2` 
 * Install Node.js
@@ -29,7 +29,7 @@
 * Java Microservice
   * Go to "Assignment 1\JavaMicroservice"
   * Run the following command to build `mvn clean install`
-  * Once the build is successful, goto http://localhost:6000 (glassfish admin console)
+  * Once the build is successful, goto http://localhost:4848 (glassfish admin console)
   * Click on "Deploy an Application" --> Choose the .war (JavaMicroservice\target\JavaMicroservice.war) and select type 
     "Web Application" --> Set "Context Root" to "JavaMicroservice" and click on OK.
   * Once deployed, click on "launch"
