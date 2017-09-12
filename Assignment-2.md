@@ -1,6 +1,7 @@
 ## Repository setup
 
-* Clone the repo and switch to remote branch Assignment_2 `git checkout Assignment_2`
+* Clone the repo and switch to remote branch Assignment_2  
+   `git checkout Assignment_2`
 
 ## Starting the UI server
 
