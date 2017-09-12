@@ -1,4 +1,3 @@
-# Assignment 1
 
 ## Installation and Configuration steps
 * Install Flask:
