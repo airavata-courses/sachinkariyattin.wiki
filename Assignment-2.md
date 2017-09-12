@@ -25,3 +25,12 @@
 * `npm start`
 * This will start the api gateway.
 
+## MySQL docker container
+> TODO
+
+## Accessing the services and UI
+* UI should be accessible at `http://localhost:7070/index.html`
+* Flask microservice: `http://localhost:5000/flask/<sometext>`
+* Java microservice:  `http://localhost:8080/JavaMicroservice/webapi/sendmessage/<sometext>`
+
+
