@@ -22,38 +22,41 @@
 * The input string will be appended by another string by each microservice and finally stored in the database. 
 * Note: If you don't see the output for the entered string when you click on 'Display', Go to [http://149.165.157.130:7070/JavaMicroservice/webapi/sendmessage/sometext](http://149.165.157.130:7070/JavaMicroservice/webapi/sendmessage/sometext) and then check again. Going to that URL will manually trigger the RabbitMQ receive() function.
 
+### Example Input and output
+ Input - `Hello`   
+ Output - `HelloFlasAppendedbyJavaMicroservice`
 
 
-## Repository setup
+# Manually deploying the containers
+
+## Repository clone
 
 * Clone the repo and switch to remote branch Assignment_2  
    `git checkout Assignment_2`
 
 ## Starting the UI server
-
-* `docker run -d -p 8090:8090 skariyat/nodeui`
+    docker pull skariyat/nodeui 
+    docker run -d -p 8090:8090 skariyat/nodeui
 
 ## Starting RabbitMQ docker container
-
-* `docker run -d --hostname my-rabbit --name some-rabbit -p 6060:15672 -p 5672:5672 -p 5671:5671 rabbitmq:3-management`
+    docker run -d --hostname my-rabbit --name some-rabbit -p 6060:15672 -p 5672:5672 -p 5671:5671 rabbitmq:3-management
 
 ## Starting the Flask service
-
-* `docker run -d -p 5000:5000 --link some-rabbit:rabbitmq skariyat/flaskservice`
+    docker pull skariyat/flaskservice
+    docker run -d -p 5000:5000 --link some-rabbit:rabbitmq skariyat/flaskservice`
 
 ## Starting the Java service
-
-* `docker run -d -p 9090:8080 --link some-rabbit:rabbitmq skariyat/javaservice`
+    docker pull skariyat/javaservice
+    docker run -d -p 9090:8080 --link some-rabbit:rabbitmq skariyat/javaservice
 
 ## Starting the API gateway
-> Note: currently not dockerized
 * Go to apigateway folder and run the following command
 * `npm install express-gateway`
 * `npm start`
 * This will start the api gateway.
 
-## MySQL docker container
-> TODO
+## MySQL 
+* MySQL is deployed on host `149.165.157.125:3306`. Docker containers communicate with the same host. No additional config is needed.
 
 ## Accessing the services and UI
 * UI should be accessible at `http://localhost:7070/index.html`
