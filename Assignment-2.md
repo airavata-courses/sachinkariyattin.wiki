@@ -1,14 +1,21 @@
 # Jenkins
-* Go to `http://149.165.157.130:10080` to access the Jenkins home page.
+* Go to [http://149.165.157.130:10080](http://149.165.157.130:10080) to access the Jenkins home page.
 * Username: `jenkinsuser`  Password: `btown123` 
 * Click on 'Build now' option of the Docker Deploy job.
 * The build steps are given below (you can look at the Jenkins console output for more details)  
-      * Pull the code from the git repository(current).
-      * Build individual modules (for eg: `mvn clean install`)
-      * Build the docker containers for each module.
-      * Finally deploy the docker containers after post build.
-* Once the build is successful, the UI can be accessed here `http://149.165.157.130:7070/index.html`
+      * Pull the code from the git repository(current).  
+      * Build individual modules (for eg: `mvn clean install`)  
+      * Build the docker containers for each module.  
+      * Finally deploy the docker containers after post build.  
+* Once the build is successful, the UI can be accessed here [http://149.165.157.130:7070/index.html](http://149.165.157.130:7070/index.html)
 * This setup uses RabbitMQ for communication and MySQL for storing data. RabbitMQ is deployed as a docker container on the same host. MySQL is deployed on host `149.165.157.125:3306`.
+
+## Testing
+* UI: [http://149.165.157.130:7070/index.html](http://149.165.157.130:7070/index.html)
+* Microservice 1: [http://149.165.157.130:7070/flask/sometext](http://149.165.157.130:7070/flask/sometext)
+* Microservice 2:  [http://149.165.157.130:7070/JavaMicroservice/webapi/sendmessage/sometext](http://149.165.157.130:7070/JavaMicroservice/webapi/sendmessage/sometext) (_Note_: Displays a blank page)
+* Microservice 3: [http://149.165.157.130:7070/JavaMicroservice/webapi/register/reg/sas](http://149.165.157.130:7070/JavaMicroservice/webapi/register/reg/sas)
+
 
 
 
