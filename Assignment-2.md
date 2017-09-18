@@ -10,16 +10,18 @@
 * Once the build is successful, the UI can be accessed here [http://149.165.157.130:7070/index.html](http://149.165.157.130:7070/index.html)
 * This setup uses RabbitMQ for communication and MySQL for storing data. RabbitMQ is deployed as a docker container on the same host. MySQL is deployed on host `149.165.157.125:3306`.
 
-## Testing
+## Services
 * UI: [http://149.165.157.130:7070/index.html](http://149.165.157.130:7070/index.html)
 * Microservice 1: [http://149.165.157.130:7070/flask/sometext](http://149.165.157.130:7070/flask/sometext)
 * Microservice 2:  [http://149.165.157.130:7070/JavaMicroservice/webapi/sendmessage/sometext](http://149.165.157.130:7070/JavaMicroservice/webapi/sendmessage/sometext) (_Note_: Displays a blank page)
 * Microservice 3: [http://149.165.157.130:7070/JavaMicroservice/webapi/register](http://149.165.157.130:7070/JavaMicroservice/webapi/register) (Database results)
 
+## Testing
 * Go to the UI ([http://149.165.157.130:7070/index.html](http://149.165.157.130:7070/index.html)) and enter any string and click on 'Submit'.  
 * Click on 'Display' to see the output.
 * The input string will be appended by another string by each microservice and finally stored in the database. 
 * Note: If you don't see the output for the entered string when you click on 'Display', Go to [http://149.165.157.130:7070/JavaMicroservice/webapi/sendmessage/sometext](http://149.165.157.130:7070/JavaMicroservice/webapi/sendmessage/sometext) and then check again. Going to that URL will manually trigger the RabbitMQ receive() function.
+
 
 
 ## Repository setup
