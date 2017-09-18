@@ -1,3 +1,17 @@
+# Jenkins
+* Go to `http://149.165.157.130:10080` to access the Jenkins home page.
+* Username: `jenkinsuser`  Password: `btown123` 
+* Click on 'Build now' option of the Docker Deploy job.
+* The build steps are given below (you can look at the Jenkins console output for more details)  
+      * Pull the code from the git repository(current).
+      * Build individual modules (for eg: `mvn clean install`)
+      * Build the docker containers for each module.
+      * Finally deploy the docker containers after post build.
+* Once the build is successful, the UI can be accessed here `http://149.165.157.130:7070/index.html`
+* This setup uses RabbitMQ for communication and MySQL for storing data. RabbitMQ is deployed as a docker container on the same host. MySQL is deployed on host `149.165.157.125:3306`.
+
+
+
 ## Repository setup
 
 * Clone the repo and switch to remote branch Assignment_2  
