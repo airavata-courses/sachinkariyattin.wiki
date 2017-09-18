@@ -59,9 +59,4 @@
 ## MySQL 
 * MySQL is deployed on host `149.165.157.125:3306`. Docker containers communicate with the same host. No additional config is needed.
 
-## Accessing the services and UI
-* UI should be accessible at `http://localhost:7070/index.html`
-* Flask microservice: `http://localhost:5000/flask/<sometext>`
-* Java microservice:  `http://localhost:8080/JavaMicroservice/webapi/sendmessage/<sometext>`
-
 
