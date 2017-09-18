@@ -2,7 +2,7 @@
 * Go to [http://149.165.157.130:10080](http://149.165.157.130:10080) to access the Jenkins home page.
 * Username: `jenkinsuser`  Password: `btown123` 
 * Click on 'Build now' option of the **Docker Deploy** job.
-* The build steps are given below (you can look at the Jenkins console output for more details)  
+* The build process involves the following steps (you can look at the Jenkins console output for more details)  
       * Pull the code from the git repository(current).  
       * Build individual modules (for eg: `mvn clean install`)  
       * Build the docker containers for each module.  
