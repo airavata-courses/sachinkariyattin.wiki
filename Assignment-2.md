@@ -1,6 +1,6 @@
 # Jenkins
 * Go to [http://149.165.157.130:10080](http://149.165.157.130:10080) to access the Jenkins home page.
-* Username: `jenkinsuser`  Password: `btown123` 
+* > Send me an email for Jenkins username and password (skariyat@indiana.edu) 
 * Click on 'Build now' option of the **Docker Deploy** job.
 * The build process involves the following steps (you can look at the Jenkins console output for more details)  
       * Pull the code from the git repository(current).  
