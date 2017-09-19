@@ -15,7 +15,7 @@
 * Microservice 1: [http://149.165.157.130:7070/flask/sometext](http://149.165.157.130:7070/flask/sometext)
 * Microservice 2:  [http://149.165.157.130:7070/JavaMicroservice/webapi/sendmessage/sometext](http://149.165.157.130:7070/JavaMicroservice/webapi/sendmessage/sometext) (_Note_: Displays a blank page)
 * Microservice 3: [http://149.165.157.130:7070/JavaMicroservice/webapi/register](http://149.165.157.130:7070/JavaMicroservice/webapi/register) (Database results)
-* Microservice 3: [http://149.165.157.130:7070/JavaMicroservice/webapi/register/reg/sas](http://149.165.157.130:7070/JavaMicroservice/webapi/register/reg/sas) (Database update)
+* Microservice 3: [http://149.165.157.130:7070/JavaMicroservice/webapi/register/reg/sometext](http://149.165.157.130:7070/JavaMicroservice/webapi/register/reg/sometext) (Database update)
 
 ## Testing
 * Go to the UI ([http://149.165.157.130:7070/index.html](http://149.165.157.130:7070/index.html)) and enter any string and click on 'Submit'.  
