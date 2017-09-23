@@ -45,7 +45,7 @@
 
 ## Starting the Java service
     docker pull skariyat/javaservice
-    docker run -d -p 9090:8080 --link skariyat/javaservice
+    docker run -d -p 9090:8080 skariyat/javaservice
 
 ## Starting the API gateway
 * Go to apigateway folder and run the following command
