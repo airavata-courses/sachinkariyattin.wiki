@@ -8,7 +8,7 @@
       * Build the docker containers for each module.  
       * Finally deploy the docker containers after post build.  
 * Once the build is successful, the UI can be accessed here [http://149.165.157.130:7070/index.html](http://149.165.157.130:7070/index.html)
-* This setup uses RabbitMQ for communication and MySQL for storing data. RabbitMQ is deployed as a docker container on the same host. MySQL is deployed on host `149.165.157.125:3306`.
+* This setup uses RabbitMQ for communication and MySQL for storing data. RabbitMQ and MySQL are deployed on the host `149.165.157.125:3306`.
 
 ## Services
 * UI: [http://149.165.157.130:7070/index.html](http://149.165.157.130:7070/index.html)
@@ -38,9 +38,6 @@
 ## Starting the UI server
     docker pull skariyat/nodeui 
     docker run -d -p 8090:8090 skariyat/nodeui
-
-## Starting RabbitMQ docker container
-    docker run -d --hostname my-rabbit --name some-rabbit -p 6060:15672 -p 5672:5672 -p 5671:5671 rabbitmq:3-management
 
 ## Starting the Flask service
     docker pull skariyat/flaskservice
