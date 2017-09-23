@@ -41,7 +41,7 @@
 
 ## Starting the Flask service
     docker pull skariyat/flaskservice
-    docker run -d -p 5000:5000 skariyat/flaskservice`
+    docker run -d -p 5000:5000 skariyat/flaskservice
 
 ## Starting the Java service
     docker pull skariyat/javaservice
