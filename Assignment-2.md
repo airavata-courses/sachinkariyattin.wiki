@@ -41,11 +41,11 @@
 
 ## Starting the Flask service
     docker pull skariyat/flaskservice
-    docker run -d -p 5000:5000 --link some-rabbit:rabbitmq skariyat/flaskservice`
+    docker run -d -p 5000:5000 skariyat/flaskservice`
 
 ## Starting the Java service
     docker pull skariyat/javaservice
-    docker run -d -p 9090:8080 --link some-rabbit:rabbitmq skariyat/javaservice
+    docker run -d -p 9090:8080 --link skariyat/javaservice
 
 ## Starting the API gateway
 * Go to apigateway folder and run the following command
