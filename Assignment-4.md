@@ -3,7 +3,6 @@
 
 ## Pull Request
 https://github.com/apache/airavata/pull/130/files
-***
 
 ## Description
 Currently there is no provision for admins to customize the dashboard to view the experiment details.
