@@ -12,6 +12,6 @@ admin - a user role which will allow to add more users or remove users from the 
 user - all users added to the group are by default in this role.
 
 ## Goal
-Create entities for each of the users (Thrift IDL)
-Generate thrift stubs
-Add handler methods (CPI's)
+* Create entities for each of the users OWNER, ADMIN, USER (Already exists)
+* Generate thrift stubs (Thrift IDL)
+* Add handler methods (CPI's for transferring ownership, assigning roles etc.)
