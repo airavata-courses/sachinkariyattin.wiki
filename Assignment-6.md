@@ -1,12 +1,17 @@
 ## Issue
-https://issues.apache.org/jira/browse/AIRAVATA-2584
+https://issues.apache.org/jira/browse/AIRAVATA-2591
 
 ## Pull Request
-https://github.com/apache/airavata/pull/137
+https://github.com/apache/airavata/pull/141
 
 ## Description
-* Write a README for the Profile Service code
-* Suggest possible improvements if possible.
+Currently, the group members do not have fine-grained roles so only the owner can add users to this group.
+It will be better to add group-member-roles:
+The owner who creates the group initially. This ownership should be transferable to a different user. Only owners should be allowed to delete the groups.
+admin - a user role which will allow to add more users or remove users from the group.
+user - all users added to the group are by default in this role.
 
 ## Goal
-Navigate through the profile service code and a README based on my understanding. Also, suggest any improvements for the existing design if possible.
+Create entities for each of the users (Thrift IDL)
+Generate thrift stubs
+Add handler methods (CPI's)
