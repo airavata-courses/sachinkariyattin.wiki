@@ -19,11 +19,13 @@ user - all users added to the group are by default in this role.
 ## Changes
 * Added the Admin and Owner models by making changes to the existing thrift files.
 * Added the following CPI methods and generated the thrift stubs  
+```
      transferGroupOwnership()  
      addGroupAdmins()  
      removeGroupAdmins()
-     hasAdminAccess()
+     hasAdminAccess()  
      hasOwnerAccess()  
+```
 * Added new persistence entities - Admin and Owner
    
     
