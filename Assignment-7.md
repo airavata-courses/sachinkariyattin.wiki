@@ -11,7 +11,8 @@ https://github.com/apache/airavata/pull/148
 ## Goal
 * Add another service module - Group-Manager to profile-service. 
 * Generate thrift stubs for the GroupManagerService.
-* Add all the group related api methods to the handler.
+* Add all the group related api methods to the GroupManagerServiceHandler from the AiravataServerHandler.
+* Add API methods to the GroupManagerServiceHandler for the group roles CPI methods which exist in sharing-registry modules
 
 ## Changes
 > In Progress
