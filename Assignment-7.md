@@ -15,6 +15,23 @@ https://github.com/apache/airavata/pull/148
 * Add API methods to the GroupManagerServiceHandler for the group roles CPI methods which exist in sharing-registry modules
 
 ## Changes
-> In Progress
+- Added GroupManagerService inside profile-service module.
+- Migrated createGroup(), updateGroup, deleteGroup(), getGroup() and getAllGroupsUserBelongs() API methods from API server to GroupManagerService.
+- Also, added the API methods for the new group roles(Owner, Admin, User) CPI's in sharing-registry module. So, the **GroupManagerService** contains the following methods
+
+```
+    createGroup()
+    updateGroup
+    deleteGroup()
+    getGroup()
+    getAllGroupsUserBelongs()
+    transferGroupOwnership()
+    addGroupAdmins()
+    removeGroupAdmins()
+    hasAdminAccess()
+    hasOwnerAccess()
+```
+- Added tests for group roles in `SharingRegistryServiceTest `and `SharingRegistryServerHandlerTest`
+- Added `GroupManagerSample (client)`  in profile-service-client-sdks module
    
     
