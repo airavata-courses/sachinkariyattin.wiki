@@ -1,3 +1,6 @@
+## Design
+
+[[https://github.com/airavata-courses/sachinkariyattin/blob/master/Assignment%201/images/design.PNG]]
 
 ## Installation and Configuration steps
 * Install Flask:
