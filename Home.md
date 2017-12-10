@@ -54,7 +54,7 @@ Currently a default view containing the experiment details is displayed. There i
 
 [[https://github.com/airavata-courses/sachinkariyattin/blob/master/Assignment%201/images/custom-dashboard.png]]
 
-The customized attributes for each user(admin) needed to be stored in the backend such that the experiment statistics are displayed based on it. Instead of creating a new module just to persist this specific information, I choose to make changes to the already existing _profile-service_ based on Suresh's suggestion. I implemented the solution by adding a new 'CustomizedDashboard' thrift data model and linked the object to the already existing UserProfile data model. Then, generated the new thrift stubs for the profile service and added a new OpenJPA entity (CustomizedDashBoardEntity) to store user preferences.
+The customized attributes for each user(admin) needed to be stored in the backend such that the experiment statistics are displayed based on it. Instead of creating a new module just to persist this specific information, I choose to make changes to the already existing _profile-service_ based on Suresh's suggestion. I implemented the solution by adding a new 'CustomDashboard' thrift data model and linked the object to the already existing UserProfile data model. Then, generated the new thrift stubs for the profile service and added a new OpenJPA entity (CustomDashBoardEntity) to store user preferences.
 
 ### Evaluation  
 Tested locally. The PR was also reviewed and merged to the develop branch.
