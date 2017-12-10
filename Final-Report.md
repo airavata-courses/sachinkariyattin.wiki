@@ -40,7 +40,6 @@ Since Neeraj was working on another sub task related to the same issue, I commun
 ### Problem Statement  
 > **airavata-profile-service**
 
-https://issues.apache.org/jira/browse/AIRAVATA-2554  
 Allow admins to customize the dashboard by storing customized dashboard attributes using profile service.  
 
 Currently a default view containing the experiment details is displayed. There is no provision for admins to customize the dashboard to view the experiment details.
@@ -65,7 +64,6 @@ The next task would be to access this particular service from the client to stor
 ### Problem Statement  
 > **airavata-profile-service**
 
-https://issues.apache.org/jira/browse/AIRAVATA-2584  
 Code review of the profile-service module and adding a README for the code walk through
 
 ### Solution Method  
@@ -83,7 +81,6 @@ https://github.com/airavata-courses/sachinkariyattin/wiki/Assignment-5
 > **airavata-sharing-registry-module**
 
 Add Group Roles capabilities to groups  
-https://issues.apache.org/jira/browse/AIRAVATA-2591
 
 Currently, the group members do not have fine-grained roles so only the owner can add users to this group.
 It will be better to add group-member-roles:  
@@ -111,7 +108,6 @@ https://github.com/airavata-courses/sachinkariyattin/wiki/Assignment-6
 
 > **airavata-sharing-registry-module** and **airavata-profile-service**
 
-https://issues.apache.org/jira/browse/AIRAVATA-2603  
 Adding/Migrating new and existing group related API methods to profile service module  
 
 The group related API methods like createGroup(), updateGroup() etc existed in the airavata-api-server module. The goal was to create a new service in the profile-service module and migrate these methods. Also, adding API methods in the profile-service module for the new group roles CPIs that existed in the sharing-registry module.  
