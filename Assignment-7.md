@@ -14,6 +14,8 @@ https://github.com/apache/airavata/pull/148
 * Add all the group related api methods to the GroupManagerServiceHandler from the AiravataServerHandler.
 * Add API methods to the GroupManagerServiceHandler for the group roles CPI methods which exist in sharing-registry modules
 
+[[https://github.com/airavata-courses/sachinkariyattin/blob/master/Assignment%201/images/group-manager.png]]  
+
 ## Changes
 - Added GroupManagerService inside profile-service module.
 - Migrated createGroup(), updateGroup, deleteGroup(), getGroup() and getAllGroupsUserBelongs() API methods from API server to GroupManagerService.
