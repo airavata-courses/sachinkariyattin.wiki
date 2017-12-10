@@ -5,6 +5,9 @@
 ## Science Gateway Architectures Fall '17 - Airavata Contributions  
 This wiki lists the contributions made by me to Apache Airavata as part of the SGA Fall '17 course. The details of the assignments and the problems that I worked on throughout the course are given below. For more details, please refer the links given in each of the assignments.
 
+## Git Commits  
+Please find my commit history [here](https://github.com/apache/airavata/commits/develop?author=sachinkariyattin)
+
 ## Assignment 3
 
 ### Problem Statement  
@@ -124,10 +127,6 @@ Tested using sample client.
 
 ### Related Wiki  
 https://github.com/airavata-courses/sachinkariyattin/wiki/Assignment-7
-
-
-## Git Commits  
-Please find my commit history [here](https://github.com/apache/airavata/commits/develop?author=sachinkariyattin)
 
 
 
