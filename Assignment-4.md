@@ -13,6 +13,9 @@ To implement dashboard customization feature so that gateway admins will be able
 * From the next time, the user should be able to see the attributes based on the saved preferences.
 
 ## Changes
+
+[[https://github.com/airavata-courses/sachinkariyattin/blob/master/Assignment%201/images/custom-dashboard.png]]
+
 This feature will require changes in both airavata backend as well as PGA.
 > **Airavata Profile Service (Backend)**  
 > Airavata uses **profile-service** to store User profile details. Customized dashboard attributes can be added to the UserProfileEntity store the dashboard preferences of that particular user. Basically the following changes are done
