@@ -88,6 +88,8 @@ It will be better to add group-member-roles:
 - ADMIN - a user role which will allow to add more users or remove users from the group.  
 - user - all users added to the group are by default in this role.  
 
+[[https://github.com/airavata-courses/sachinkariyattin/blob/master/Assignment%201/images/sharing.PNG]]
+
 ### Solution Method  
 **Jira Issue:** https://issues.apache.org/jira/browse/AIRAVATA-2591  
 **Pull Request:**   
