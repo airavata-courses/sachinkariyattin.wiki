@@ -16,6 +16,9 @@ user - all users added to the group are by default in this role.
 * Generate thrift stubs (Thrift IDL)
 * Add handler methods (CPI's for transferring ownership, assigning roles etc.)
 
+[[https://github.com/airavata-courses/sachinkariyattin/blob/master/Assignment%201/images/sharing.PNG]]
+
+
 ## Changes
 * Added the Admin and Owner models by making changes to the existing thrift files.
 * Added the following CPI methods and generated the thrift stubs  
