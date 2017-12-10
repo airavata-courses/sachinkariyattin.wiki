@@ -1,1 +1,1 @@
-### **Indiana University | Sachin Kariyattin | Science Gateway Architectures Fall '17**
+Indiana University | Sachin Kariyattin | Science Gateway Architectures Fall '17
