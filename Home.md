@@ -122,6 +122,8 @@ The group related API methods like createGroup(), updateGroup() etc existed in t
 **Jira Issue:** https://issues.apache.org/jira/browse/AIRAVATA-2603  
 **Pull Request:** https://github.com/apache/airavata/pull/148  (**_Review in progress_**)  
 
+[[https://github.com/airavata-courses/sachinkariyattin/blob/master/Assignment%201/images/group-manager.png]]
+
 The goal was to add a new service module in the profile-service along with IAMAdminService, UserprofileService and TenantProfileService. Added GroupMangerService in the profile service module and added all the group related methods as APIs using the thrift IDL. Generated thrift stubs for the same. Added sharing registry service dependency on the profile-service. Linked all the APIs with the respective CPIs in the GroupManagerServiceHandler. Implemented a sample client to test the GroupManagerService.
 
 ### Evaluation  
