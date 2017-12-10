@@ -24,6 +24,8 @@ Currently in Experiment Statistics --> Get Statistics (Search experiments) we on
 
 As this was the first time that I was working with one of the Airavata components, the first step for me was to understand the PHP Laravel framework in which the PHP Gateway for Airavata has been developed. Then, I was able to trace the code and identify which part of the code (files) needed changes. I implemented the solution by making coding changes in the experiment container blade and the experiment utilities files.
 
+[[https://github.com/airavata-courses/sachinkariyattin/blob/master/Assignment%201/images/dashboard.PNG]]
+
 ### Evaluation  
 Tested locally. The pull request contains the screen shot of the new UI after changes were made.
 
@@ -38,7 +40,7 @@ Since Neeraj was working on another sub task related to the same issue, I commun
 ## Assignment 4
 
 ### Problem Statement  
-> **airavata-profile-service**
+> **airavata-profile-service** and **airavata-PGA**  
 
 Allow admins to customize the dashboard by storing customized dashboard attributes using profile service.  
 
