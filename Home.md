@@ -122,7 +122,7 @@ The group related API methods like createGroup(), updateGroup() etc existed in t
 
 ### Solution Method  
 **Jira Issue:** https://issues.apache.org/jira/browse/AIRAVATA-2603  
-**Pull Request:** https://github.com/apache/airavata/pull/148  (**_Review in progress_**)  
+**Pull Request:** https://github.com/apache/airavata/pull/148  (**_Merged_**)  
 
 [[https://github.com/airavata-courses/sachinkariyattin/blob/master/Assignment%201/images/group-manager.png]]
 
